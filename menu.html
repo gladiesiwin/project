@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EJ Food · Menu</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container nav-wrapper">
+            <div class="logo"><i class="fas fa-utensils"></i>EJ<span>Food</span></div>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="menu.html" class="active">Menu</a>
+                <a href="contact.html">Contact</a>
+                <a href="testimonials.html">Reviews</a>
+                <a href="login.html">Login</a>
+                <a href="register.html">Sign up</a>
+                <a href="order.html">Order</a>
+                <a href="cart.html">Cart</a>
+            </div>
+            <div class="nav-actions">
+                <div class="location-bar"><i class="fas fa-map-marker-alt"></i> New York</div>
+                <a href="cart.html" class="btn btn-cart">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-badge" id="cartCountNav">0</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="page-header">
+            <h1>Our Menu</h1>
+            <p>Explore our delicious range of freshly prepared dishes.</p>
+        </div>
+
+        <!-- Filter Chips -->
+        <div class="category-scroll">
+            <div class="cat-chip active"><i class="fas fa-utensils"></i> All</div>
+            <div class="cat-chip"><i class="fas fa-pizza-slice"></i> Pizza</div>
+            <div class="cat-chip"><i class="fas fa-hamburger"></i> Burgers</div>
+            <div class="cat-chip"><i class="fas fa-fish"></i> Seafood</div>
+            <div class="cat-chip"><i class="fas fa-mug-hot"></i> Drinks</div>
+            <div class="cat-chip"><i class="fas fa-ice-cream"></i> Dessert</div>
+            <div class="cat-chip"><i class="fas fa-leaf"></i> Vegan</div>
+        </div>
+
+        <div class="menu-grid" id="fullMenuGrid"></div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div><h4><i class="fas fa-utensils" style="color:#e67e22;"></i> EJ Food</h4><p>Fresh & tasty food delivered.</p></div>
+                <div><h4>Quick links</h4><a href="menu.html">Menu</a><a href="cart.html">Cart</a></div>
+                <div><h4>Contact</h4><a href="contact.html">hello@ejfood.com</a></div>
+                <div><h4>Follow us</h4><div class="social"><i class="fab fa-instagram"></i><i class="fab fa-facebook"></i><i class="fab fa-twitter"></i></div></div>
+            </div>
+            <div class="footer-bottom">© 2026 EJ Food</div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
